@@ -37,8 +37,8 @@ From low-level technologies like operating systems (**Genode**) to **Deep Learni
     * Guidance Assistance System with Temi Robot.
     * Languages: Java, Kotlin, Python
 
----
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=karin627&layout=compact&theme=radical" alt="Top Languages" />
-</div>
+* **Genode Porting** (still in private)
+    * Porting Genode framework based Sculpt OS to:
+      1. Armstone i.MX8M Plus
+      2. Verdin i.MX8M Plus
+      3. Verdin i.MX95
